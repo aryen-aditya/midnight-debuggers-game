@@ -1,4 +1,4 @@
-import { destinations as rawDestinations } from '../../../destinations.js';
+import { destinations as rawDestinations } from './destinations.js';
 import { getPlaceBookingUrl, getActivityBookingUrl } from './bucketlisttUrls.js';
 
 // Visual & atmospheric profiles keyed strictly to the real places in destinations.js.
