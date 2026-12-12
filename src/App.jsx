@@ -10,7 +10,7 @@ import {
 } from 'lucide-react';
 import LobbyScreen from './components/LobbyScreen.jsx';
 import DestinationPickerScreen from './components/DestinationPickerScreen.jsx';
-import WorldCanvasScreen from './components/WorldCanvasScreen.jsx';
+import World3DScreen from './components/World3DScreen.jsx';
 import { getDestinationByPlace } from './data/destinationsAdapter.js';
 import {
   getInitialMuted,
@@ -139,7 +139,11 @@ export default function App() {
     : null;
 
   return (
-    <div className="min-h-dvh bg-slate-950 text-slate-100 flex flex-col">
+    <div
+      className={`${
+        isWorldStage ? 'h-dvh overflow-hidden' : 'min-h-dvh'
+      } bg-slate-950 text-slate-100 flex flex-col`}
+    >
       {/* Top Room Bar */}
       <header className="sticky top-0 z-30 bg-slate-950/90 backdrop-blur border-b border-slate-800 pt-[env(safe-area-inset-top)]">
         <div className="max-w-6xl mx-auto px-3 sm:px-4 py-2.5 flex items-center justify-between gap-2 flex-wrap">
@@ -236,10 +240,10 @@ export default function App() {
         </div>
       </header>
 
-      {/* Screen 2 (Picker) or Screen 3 (2D HTML5 Canvas World) */}
-      <main className="flex-1 flex flex-col">
+      {/* Screen 2 (Picker) or Screen 3 (3D Three.js World) */}
+      <main className="flex-1 min-h-0 flex flex-col">
         {isWorldStage && activeDestination ? (
-          <WorldCanvasScreen
+          <World3DScreen
             destination={activeDestination}
             localPlayer={session.player}
             players={players}

@@ -192,7 +192,7 @@ export default function DestinationPickerScreen({
                     className="min-h-10 px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-xs sm:text-sm inline-flex items-center justify-center gap-1.5 transition cursor-pointer shadow-md shadow-amber-500/15"
                   >
                     <Compass className="w-4 h-4" />
-                    Explore 2D World
+                    Explore 3D World
                   </button>
 
                   <a
