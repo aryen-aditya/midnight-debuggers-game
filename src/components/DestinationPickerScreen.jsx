@@ -48,10 +48,10 @@ export default function DestinationPickerScreen({
             Pick a City &amp; Activity
           </h1>
           <p className="text-sm text-slate-400">
-            Real destinations &amp; experiences from{' '}
-            <code className="text-amber-300 text-xs bg-slate-900 px-1.5 py-0.5 rounded">
-              destinations.js
-            </code>
+            Real destinations &amp; experiences curated by{' '}
+            <span className="text-amber-300 font-semibold">
+              Midnight Debuggers
+            </span>
             . Tap any activity to open it on Bucketlistt.
           </p>
         </div>
